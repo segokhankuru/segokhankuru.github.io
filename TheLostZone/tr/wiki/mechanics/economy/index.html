@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekonomi - Kayıp Bölge Wiki</title>
+<meta name="description" content="Tüccarlara satış, fiyatlar, stok yenilemeleri ve onarımlar.">
+<link rel="canonical" href="https://segokhankuru.github.io/TheLostZone/tr/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="tr" href="https://segokhankuru.github.io/TheLostZone/tr/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="en" href="https://segokhankuru.github.io/TheLostZone/en/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="de" href="https://segokhankuru.github.io/TheLostZone/de/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="fr" href="https://segokhankuru.github.io/TheLostZone/fr/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="es" href="https://segokhankuru.github.io/TheLostZone/es/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="pt-BR" href="https://segokhankuru.github.io/TheLostZone/pt-BR/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="it" href="https://segokhankuru.github.io/TheLostZone/it/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="pl" href="https://segokhankuru.github.io/TheLostZone/pl/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="ru" href="https://segokhankuru.github.io/TheLostZone/ru/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="uk" href="https://segokhankuru.github.io/TheLostZone/uk/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="ja" href="https://segokhankuru.github.io/TheLostZone/ja/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="ko" href="https://segokhankuru.github.io/TheLostZone/ko/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://segokhankuru.github.io/TheLostZone/zh-Hans/wiki/mechanics/economy/">
+<link rel="alternate" hreflang="x-default" href="https://segokhankuru.github.io/TheLostZone/en/wiki/mechanics/economy/">
+<link rel="icon" href="../../../../favicon.png">
+<link rel="stylesheet" href="../../../../wiki-assets/wiki.css">
+<script src="../../../../wiki-assets/wiki.js" defer></script>
+</head>
+<body data-filter-ph="Bu tabloyu filtrele" data-none="Hiçbir şey bulunamadı" data-all="tümü">
+<header class="top">
+<a class="brand" href="../../"><img src="../../../../img/icon.png" width="32" height="32" alt="">Kayıp Bölge Wiki</a>
+<form class="sf" action="../../all/" role="search"><input type="search" name="q" placeholder="Eşya, görev, harita ara…" aria-label="Wiki'de ara" data-idx="../../search.json" data-base="../../" autocomplete="off"><div class="sr" hidden></div></form>
+<details class="lp"><summary><span class="vh">Dil: </span>Türkçe</summary><ul><li><a href="../../../../tr/wiki/mechanics/economy/" hreflang="tr" lang="tr" data-code="tr" aria-current="true">Türkçe</a></li><li><a href="../../../../en/wiki/mechanics/economy/" hreflang="en" lang="en" data-code="en">English</a></li><li><a href="../../../../de/wiki/mechanics/economy/" hreflang="de" lang="de" data-code="de">Deutsch</a></li><li><a href="../../../../fr/wiki/mechanics/economy/" hreflang="fr" lang="fr" data-code="fr">Français</a></li><li><a href="../../../../es/wiki/mechanics/economy/" hreflang="es" lang="es" data-code="es">Español</a></li><li><a href="../../../../pt-BR/wiki/mechanics/economy/" hreflang="pt-BR" lang="pt-BR" data-code="pt-BR">Português (Brasil)</a></li><li><a href="../../../../it/wiki/mechanics/economy/" hreflang="it" lang="it" data-code="it">Italiano</a></li><li><a href="../../../../pl/wiki/mechanics/economy/" hreflang="pl" lang="pl" data-code="pl">Polski</a></li><li><a href="../../../../ru/wiki/mechanics/economy/" hreflang="ru" lang="ru" data-code="ru">Русский</a></li><li><a href="../../../../uk/wiki/mechanics/economy/" hreflang="uk" lang="uk" data-code="uk">Українська</a></li><li><a href="../../../../ja/wiki/mechanics/economy/" hreflang="ja" lang="ja" data-code="ja">日本語</a></li><li><a href="../../../../ko/wiki/mechanics/economy/" hreflang="ko" lang="ko" data-code="ko">한국어</a></li><li><a href="../../../../zh-Hans/wiki/mechanics/economy/" hreflang="zh-Hans" lang="zh-Hans" data-code="zh-Hans">简体中文</a></li></ul></details>
+</header>
+<div class="wrap">
+<main>
+<nav class="bc" aria-label="Gezinti yolu"><a href="../../">Wiki ana sayfa</a> <span aria-hidden="true">›</span> <a href="../../mechanics/">Oyun mekanikleri</a></nav>
+<h1>Ekonomi</h1>
+<details class="toc" open><summary>İçindekiler</summary><ol><li><a href="#sell">Tüccarlara satış</a></li><li><a href="#buy">Tüccarlardan alış</a></li><li><a href="#restock">Stok yenileme</a></li><li><a href="#repair">Onarım hizmeti</a></li><li><a href="#perslot">Envanter hücresi başına en iyi değer</a></li></ol></details>
+<p>Para (TL), ganimet satarak ve görev bitirerek kazanılır. Yeni bir karakter 250.000 TL ile başlar.</p><section id="sell"><h2>Tüccarlara satış</h2>
+<p>Her tüccar, bir eşyanın temel değerinin bir payını öder. Kategoriye göre paylar:</p><div class="tw"><table class="t sort">
+<thead><tr><th>Kategori</th><th class="num">Doktor Selin</th><th class="num">Topçu Rıza</th><th class="num">Kumandan Kaya</th><th class="num">Hurdacı Memo</th></tr></thead>
+<tbody>
+<tr><td><a href="../../items/ammo/">Mühimmat</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/armor/">Zırh</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/backpack/">Çanta</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/barter/">Takas</a></td><td class="num" data-v="0.5">%50</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.6">%45 – %60</td></tr>
+<tr><td><a href="../../items/case/">Kutu</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/mod/">Eklenti</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/food/">Yiyecek</a></td><td class="num" data-v="0.5">%50</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/grenade/">El Bombası</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/helmet/">Kask</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/key/">Anahtar</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/meds/">Tıbbi</a></td><td class="num" data-v="0.5">%50</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/quest/">Görev Eşyası</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.3">%30</td></tr>
+<tr><td><a href="../../items/rig/">Yelek</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/repair/">Tamir</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+<tr><td><a href="../../items/secure/">Güvenli Kutu</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td></tr>
+<tr><td><a href="../../items/valuable/">Değerli</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0">–</td><td class="num" data-v="0.6">%60</td></tr>
+<tr><td><a href="../../items/weapon/">Silah</a></td><td class="num" data-v="0">–</td><td class="num" data-v="0.55">%55</td><td class="num" data-v="0">–</td><td class="num" data-v="0.45">%45</td></tr>
+</tbody></table></div><p>Fiyatlar, yeni durumdaki tek bir eşya içindir. Sattığın son 20 eşya, bir sonraki baskının başlamasına kadar geri alınabilir.</p>
+</section>
+<section id="buy"><h2>Tüccarlardan alış</h2>
+<p>Satın alma fiyatı = temel değer × tüccarın sadakat seviyendeki fiyat çarpanı:</p><div class="tw"><table class="t">
+<thead><tr><th>Tüccar</th><th class="num">LL1</th><th class="num">LL2</th><th class="num">LL3</th><th class="num">LL4</th></tr></thead>
+<tbody>
+<tr><td><a href="../../traders/doktor/">Doktor Selin</a></td><td class="num" data-v="1.25">×1,25</td><td class="num" data-v="1.15">×1,15</td><td class="num" data-v="1.05">×1,05</td><td class="num" data-v="1">×1</td></tr>
+<tr><td><a href="../../traders/silahci/">Topçu Rıza</a></td><td class="num" data-v="1.25">×1,25</td><td class="num" data-v="1.15">×1,15</td><td class="num" data-v="1.05">×1,05</td><td class="num" data-v="1">×1</td></tr>
+<tr><td><a href="../../traders/kumandan/">Kumandan Kaya</a></td><td class="num" data-v="1.25">×1,25</td><td class="num" data-v="1.15">×1,15</td><td class="num" data-v="1.05">×1,05</td><td class="num" data-v="1">×1</td></tr>
+<tr><td><a href="../../traders/hurdaci/">Hurdacı Memo</a></td><td class="num" data-v="1.25">×1,25</td><td class="num" data-v="1.15">×1,15</td><td class="num" data-v="1.05">×1,05</td><td class="num" data-v="1">×1</td></tr>
+</tbody></table></div><ul><li>Yalnızca sadakat seviyesi 3'te görünen stok %10 daha pahalıdır.</li>
+<li>Yalnızca sadakat seviyesi 4'te görünen stok %20 daha pahalıdır.</li></ul>
+</section>
+<section id="restock"><h2>Stok yenileme</h2>
+<p>Stok gerçek saate göre her 2 sa. yenilenir; ayrıca hayatta kaldığın ya da en az 5 dk. süren her baskından sonra da yenilenir.</p>
+</section>
+<section id="repair"><h2>Onarım hizmeti</h2>
+<p><a href="../../traders/kumandan/">Kumandan Kaya</a> zırh ve kaskları para karşılığı onarır. Onarım kitleri, baskın sırasında dayanıklılığı geri kazandırır:</p><ul><li><a class="il r1" href="../../items/rp_silah/"><img class="ic" src="../../../../wiki-assets/img/is/rp_silah.webp" width="32" height="32" alt="" loading="lazy"><span>Silah Tamir Kiti</span></a> <span class="small mut">3 kullanım. Her kullanımda bir silahın 30 dayanıklılığını geri kazandırır (en fazla tam değere).</span></li>
+<li><a class="il r1" href="../../items/rp_zirh/"><img class="ic" src="../../../../wiki-assets/img/is/rp_zirh.webp" width="32" height="32" alt="" loading="lazy"><span>Zırh Tamir Kiti</span></a> <span class="small mut">3 kullanım. Her kullanımda bir zırh veya kaskın 25 dayanıklılığını geri kazandırır (en fazla tam değere).</span></li></ul>
+</section>
+<section id="perslot"><h2>Envanter hücresi başına en iyi değer</h2>
+<div class="tw"><table class="t sort">
+<thead><tr><th>Eşya</th><th>Boyut</th><th class="num">En iyi satış fiyatı</th><th class="num">Hücre başına</th></tr></thead>
+<tbody>
+<tr><td data-v="Altın Külçe"><a class="il r5" href="../../items/vl_altin_kulce/"><img class="ic" src="../../../../wiki-assets/img/is/vl_altin_kulce.webp" width="32" height="32" alt="" loading="lazy"><span>Altın Külçe</span></a></td><td>1×1</td><td class="num" data-v="210000">210.000 TL</td><td class="num" data-v="210000">210.000 TL</td></tr>
+<tr><td data-v="Bizans İkonası"><a class="il r5" href="../../items/vl_bizans_ikonasi/"><img class="ic" src="../../../../wiki-assets/img/is/vl_bizans_ikonasi.webp" width="16" height="32" alt="" loading="lazy"><span>Bizans İkonası</span></a></td><td>1×2</td><td class="num" data-v="300000">300.000 TL</td><td class="num" data-v="150000">150.000 TL</td></tr>
+<tr><td data-v="Altın Kesesi"><a class="il r4" href="../../items/vl_altin_kesesi/"><img class="ic" src="../../../../wiki-assets/img/is/vl_altin_kesesi.webp" width="32" height="32" alt="" loading="lazy"><span>Altın Kesesi</span></a></td><td>1×1</td><td class="num" data-v="90000">90.000 TL</td><td class="num" data-v="90000">90.000 TL</td></tr>
+<tr><td data-v="Kripto Cüzdan"><a class="il r4" href="../../items/vl_kripto/"><img class="ic" src="../../../../wiki-assets/img/is/vl_kripto.webp" width="32" height="32" alt="" loading="lazy"><span>Kripto Cüzdan</span></a></td><td>1×1</td><td class="num" data-v="72000">72.000 TL</td><td class="num" data-v="72000">72.000 TL</td></tr>
+<tr><td data-v="Omega-0"><a class="il r4" href="../../items/md_omega/"><img class="ic" src="../../../../wiki-assets/img/is/md_omega.webp" width="32" height="32" alt="" loading="lazy"><span>Omega-0</span></a></td><td>1×1</td><td class="num" data-v="55000">55.000 TL</td><td class="num" data-v="55000">55.000 TL</td></tr>
+<tr><td data-v="Murassa Hançer"><a class="il r4" href="../../items/vl_murassa_hancer/"><img class="ic" src="../../../../wiki-assets/img/is/vl_murassa_hancer.webp" width="32" height="16" alt="" loading="lazy"><span>Murassa Hançer</span></a></td><td>2×1</td><td class="num" data-v="108000">108.000 TL</td><td class="num" data-v="54000">54.000 TL</td></tr>
+<tr><td data-v="Pırlanta Küpe"><a class="il r3" href="../../items/vl_pirlanta_kupe/"><img class="ic" src="../../../../wiki-assets/img/is/vl_pirlanta_kupe.webp" width="32" height="32" alt="" loading="lazy"><span>Pırlanta Küpe</span></a></td><td>1×1</td><td class="num" data-v="51000">51.000 TL</td><td class="num" data-v="51000">51.000 TL</td></tr>
+<tr><td data-v="Anahtarlık"><a class="il r2" href="../../items/cs_anahtar/"><img class="ic" src="../../../../wiki-assets/img/is/cs_anahtar.webp" width="32" height="32" alt="" loading="lazy"><span>Anahtarlık</span></a></td><td>1×1</td><td class="num" data-v="50400">50.400 TL</td><td class="num" data-v="50400">50.400 TL</td></tr>
+<tr><td data-v="Zümrüt Broş"><a class="il r3" href="../../items/vl_zumrut_bros/"><img class="ic" src="../../../../wiki-assets/img/is/vl_zumrut_bros.webp" width="32" height="32" alt="" loading="lazy"><span>Zümrüt Broş</span></a></td><td>1×1</td><td class="num" data-v="45000">45.000 TL</td><td class="num" data-v="45000">45.000 TL</td></tr>
+<tr><td data-v="Elmas Kol Düğmeleri"><a class="il r3" href="../../items/vl_kol_dugmesi/"><img class="ic" src="../../../../wiki-assets/img/is/vl_kol_dugmesi.webp" width="32" height="32" alt="" loading="lazy"><span>Elmas Kol Düğmeleri</span></a></td><td>1×1</td><td class="num" data-v="42000">42.000 TL</td><td class="num" data-v="42000">42.000 TL</td></tr>
+<tr><td data-v="Nişan Yüzüğü"><a class="il r3" href="../../items/vl_nisan_yuzugu/"><img class="ic" src="../../../../wiki-assets/img/is/vl_nisan_yuzugu.webp" width="32" height="32" alt="" loading="lazy"><span>Nişan Yüzüğü</span></a></td><td>1×1</td><td class="num" data-v="39000">39.000 TL</td><td class="num" data-v="39000">39.000 TL</td></tr>
+<tr><td data-v="İnci Kolye"><a class="il r3" href="../../items/vl_inci_kolye/"><img class="ic" src="../../../../wiki-assets/img/is/vl_inci_kolye.webp" width="32" height="32" alt="" loading="lazy"><span>İnci Kolye</span></a></td><td>1×1</td><td class="num" data-v="36000">36.000 TL</td><td class="num" data-v="36000">36.000 TL</td></tr>
+<tr><td data-v="Ekran Kartı"><a class="il r4" href="../../items/br_gpu/"><img class="ic" src="../../../../wiki-assets/img/is/br_gpu.webp" width="32" height="16" alt="" loading="lazy"><span>Ekran Kartı</span></a></td><td>2×1</td><td class="num" data-v="66000">66.000 TL</td><td class="num" data-v="33000">33.000 TL</td></tr>
+<tr><td data-v="Mühürlü Yüzük"><a class="il r3" href="../../items/vl_muhurlu_yuzuk/"><img class="ic" src="../../../../wiki-assets/img/is/vl_muhurlu_yuzuk.webp" width="32" height="32" alt="" loading="lazy"><span>Mühürlü Yüzük</span></a></td><td>1×1</td><td class="num" data-v="33000">33.000 TL</td><td class="num" data-v="33000">33.000 TL</td></tr>
+<tr><td data-v="Kırmızı Güvenlik Kartı"><a class="il r3" href="../../items/key_lab_kirmizi/"><img class="ic" src="../../../../wiki-assets/img/is/key_lab_kirmizi.webp" width="32" height="32" alt="" loading="lazy"><span>Kırmızı Güvenlik Kartı</span></a></td><td>1×1</td><td class="num" data-v="31500">31.500 TL</td><td class="num" data-v="31500">31.500 TL</td></tr>
+<tr><td data-v="Altın Çakmak"><a class="il r3" href="../../items/vl_altin_cakmak/"><img class="ic" src="../../../../wiki-assets/img/is/vl_altin_cakmak.webp" width="32" height="32" alt="" loading="lazy"><span>Altın Çakmak</span></a></td><td>1×1</td><td class="num" data-v="27000">27.000 TL</td><td class="num" data-v="27000">27.000 TL</td></tr>
+<tr><td data-v="Kehribar Tespih"><a class="il r3" href="../../items/vl_kehribar_tespih/"><img class="ic" src="../../../../wiki-assets/img/is/vl_kehribar_tespih.webp" width="32" height="32" alt="" loading="lazy"><span>Kehribar Tespih</span></a></td><td>1×1</td><td class="num" data-v="25200">25.200 TL</td><td class="num" data-v="25200">25.200 TL</td></tr>
+<tr><td data-v="ARGE-7 Erişim Kartı"><a class="il r3" href="../../items/br_argekart/"><img class="ic" src="../../../../wiki-assets/img/is/br_argekart.webp" width="32" height="32" alt="" loading="lazy"><span>ARGE-7 Erişim Kartı</span></a></td><td>1×1</td><td class="num" data-v="24750">24.750 TL</td><td class="num" data-v="24750">24.750 TL</td></tr>
+<tr><td data-v="Kurtuluş Madalyası"><a class="il r3" href="../../items/vl_madalya/"><img class="ic" src="../../../../wiki-assets/img/is/vl_madalya.webp" width="32" height="32" alt="" loading="lazy"><span>Kurtuluş Madalyası</span></a></td><td>1×1</td><td class="num" data-v="24000">24.000 TL</td><td class="num" data-v="24000">24.000 TL</td></tr>
+<tr><td data-v="Gümüş Cep Saati"><a class="il r2" href="../../items/vl_cep_saati/"><img class="ic" src="../../../../wiki-assets/img/is/vl_cep_saati.webp" width="32" height="32" alt="" loading="lazy"><span>Gümüş Cep Saati</span></a></td><td>1×1</td><td class="num" data-v="22800">22.800 TL</td><td class="num" data-v="22800">22.800 TL</td></tr>
+<tr><td data-v="Mühürlü Mektup"><a class="il r2" href="../../items/vl_muhurlu_mektup/"><img class="ic" src="../../../../wiki-assets/img/is/vl_muhurlu_mektup.webp" width="32" height="32" alt="" loading="lazy"><span>Mühürlü Mektup</span></a></td><td>1×1</td><td class="num" data-v="21000">21.000 TL</td><td class="num" data-v="21000">21.000 TL</td></tr>
+<tr><td data-v="Altay Kask"><a class="il r4" href="../../items/hm_altay/"><img class="ic" src="../../../../wiki-assets/img/is/hm_altay.webp" width="32" height="32" alt="" loading="lazy"><span>Altay Kask</span></a></td><td>2×2</td><td class="num" data-v="82500">82.500 TL</td><td class="num" data-v="20625">20.625 TL</td></tr>
+<tr><td data-v="Değerli Eşya Kutusu"><a class="il r3" href="../../items/cs_degerli/"><img class="ic" src="../../../../wiki-assets/img/is/cs_degerli.webp" width="32" height="32" alt="" loading="lazy"><span>Değerli Eşya Kutusu</span></a></td><td>2×2</td><td class="num" data-v="81000">81.000 TL</td><td class="num" data-v="20250">20.250 TL</td></tr>
+<tr><td data-v="Lazer-Fener Kombosu"><a class="il r2" href="../../items/ek_kombo/"><img class="ic" src="../../../../wiki-assets/img/is/ek_kombo.webp" width="32" height="32" alt="" loading="lazy"><span>Lazer-Fener Kombosu</span></a></td><td>1×1</td><td class="num" data-v="19800">19.800 TL</td><td class="num" data-v="19800">19.800 TL</td></tr>
+<tr><td data-v="Gümüş Pusula"><a class="il r2" href="../../items/vl_gumus_pusula/"><img class="ic" src="../../../../wiki-assets/img/is/vl_gumus_pusula.webp" width="32" height="32" alt="" loading="lazy"><span>Gümüş Pusula</span></a></td><td>1×1</td><td class="num" data-v="19200">19.200 TL</td><td class="num" data-v="19200">19.200 TL</td></tr>
+</tbody></table></div>
+</section>
+
+</main>
+<nav class="side" aria-label="Wiki bölümleri"><ul><li><a href="../../">Wiki ana sayfa</a></li><li><a href="../../items/">Eşyalar</a></li><li><a href="../../traders/">Tüccarlar</a></li><li><a href="../../quests/">Görevler</a></li><li><a href="../../maps/">Haritalar</a></li><li><a href="../../enemies/">Düşmanlar</a></li><li><a href="../../hideout/">Karargah</a></li><li><a href="../../loot/">Ganimet tabloları</a></li><li><a href="../../mechanics/" aria-current="page">Oyun mekanikleri</a></li><li><a href="../../all/">Tüm sayfalar</a></li></ul></nav>
+</div>
+<footer>1.2.0 sürümünün oyun verilerinden üretilmiştir · <a href="../../../../tr/">Kayıp Bölge</a> · <a href="../../../../tr/privacy/">Gizlilik Politikası</a></footer>
+</body>
+</html>
